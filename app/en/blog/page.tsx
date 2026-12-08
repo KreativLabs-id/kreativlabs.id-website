@@ -1,9 +1,11 @@
 "use client";
 
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import NavbarEN from "@/components/NavbarEN";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/sections/en/Footer";
-import { ArrowRight, Calendar, Clock } from "lucide-react";
+import { ArrowRight, Calendar, Clock, Eye, Search, X } from "lucide-react";
+import { formatViewCount } from "@/components/BlogViewCounter";
 import AnimatedSection from "@/components/AnimatedSection";
 import FadeInStagger from "@/components/FadeInStagger";
 import Image from "next/image";
@@ -35,10 +37,63 @@ function parseDateIndonesian(dateStr: string): Date {
   return new Date();
 }
 
+function subscribeToUrlSearch(callback: () => void) {
+  window.addEventListener("popstate", callback);
+  return () => window.removeEventListener("popstate", callback);
+}
+
+function getUrlSearchSnapshot() {
+  return new URLSearchParams(window.location.search).get("search") ?? "";
+}
+
+function getServerSearchSnapshot() {
+  return "";
+}
+
 export default function BlogPageEN() {
-  const sortedPosts = [...blogPosts].sort((a, b) => {
-    return parseDateIndonesian(b.date).getTime() - parseDateIndonesian(a.date).getTime();
-  });
+  const [viewsMap, setViewsMap] = useState<Record<string, number>>({});
+  const urlSearch = useSyncExternalStore(
+    subscribeToUrlSearch,
+    getUrlSearchSnapshot,
+    getServerSearchSnapshot
+  );
+  const [customQuery, setCustomQuery] = useState<string | null>(null);
+  const searchQuery = customQuery ?? urlSearch;
+  const [selectedCategory, setSelectedCategory] = useState("All");
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/blog-views", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { views?: Record<string, number> } | null) => {
+        if (!cancelled && data?.views) setViewsMap(data.views);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const categories = useMemo(
+    () => ["All", ...Array.from(new Set(blogPosts.map((post) => post.category)))],
+    []
+  );
+
+  const sortedPosts = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return [...blogPosts]
+      .sort((a, b) => parseDateIndonesian(b.date).getTime() - parseDateIndonesian(a.date).getTime())
+      .filter((post) => {
+        const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;
+        const matchesQuery =
+          !q ||
+          post.title.toLowerCase().includes(q) ||
+          post.excerpt.toLowerCase().includes(q) ||
+          post.category.toLowerCase().includes(q) ||
+          post.tags.some((t) => t.toLowerCase().includes(q));
+        return matchesCategory && matchesQuery;
+      });
+  }, [searchQuery, selectedCategory]);
 
   return (
     <main className="min-h-screen bg-background overflow-x-hidden w-full">
@@ -56,6 +111,48 @@ export default function BlogPageEN() {
                 Practical guides and actionable insights on web engineering, modern design, SEO, and
                 business growth.
               </p>
+
+              {/* Search & Category Filter */}
+              <div className="mt-7 space-y-4">
+                <div className="relative max-w-md mx-auto">
+                  <Search className="w-4 h-4 text-foreground/45 absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
+                  <input
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => setCustomQuery(e.target.value)}
+                    placeholder="Search articles, business tips, AI, SEO..."
+                    aria-label="Search blog articles"
+                    className="w-full pl-10 pr-9 py-2.5 rounded-full bg-card border border-border/80 text-xs sm:text-sm text-foreground placeholder:text-foreground/45 focus:outline-none focus:border-primary transition-colors"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={() => setCustomQuery("")}
+                      aria-label="Clear search"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-foreground/45 hover:text-foreground"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  )}
+                </div>
+
+                <div className="flex flex-wrap items-center justify-center gap-2">
+                  {categories.map((cat) => (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => setSelectedCategory(cat)}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-medium transition-colors cursor-pointer ${
+                        selectedCategory === cat
+                          ? "bg-primary text-primary-foreground"
+                          : "bg-card border border-border/80 text-foreground/70 hover:border-primary/50 hover:text-primary"
+                      }`}
+                    >
+                      {cat}
+                    </button>
+                  ))}
+                </div>
+              </div>
             </div>
           </AnimatedSection>
         </div>
@@ -79,7 +176,7 @@ export default function BlogPageEN() {
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                         />
-                        <div className="absolute inset-0 bg-gradient-to-t from-background/30 via-transparent to-transparent pointer-events-none" />
+                        <div className="absolute inset-0 bg-linear-to-t from-background/30 via-transparent to-transparent pointer-events-none" />
                       </div>
 
                       {/* Post Details */}
@@ -89,9 +186,15 @@ export default function BlogPageEN() {
                             <span className="font-semibold text-primary uppercase tracking-wider text-[11px]">
                               {post.category}
                             </span>
-                            <div className="flex items-center gap-1">
-                              <Clock className="w-3 h-3" />
-                              <span>{post.readTime}</span>
+                            <div className="flex items-center gap-3 tabular-nums">
+                              <span className="flex items-center gap-1">
+                                <Eye className="w-3 h-3" />
+                                <span>{formatViewCount(viewsMap[post.slug] ?? 0, "en")}</span>
+                              </span>
+                              <span className="flex items-center gap-1">
+                                <Clock className="w-3 h-3" />
+                                <span>{post.readTime}</span>
+                              </span>
                             </div>
                           </div>
 

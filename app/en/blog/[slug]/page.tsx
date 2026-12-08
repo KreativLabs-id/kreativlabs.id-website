@@ -3,11 +3,12 @@ import NavbarEN from "@/components/NavbarEN";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/sections/en/Footer";
 import BlogShareButton from "@/components/BlogShareButton";
+import BlogViewCounter from "@/components/BlogViewCounter";
 import { ArrowLeft, Clock, Calendar, Tag } from "lucide-react";
 import AnimatedSection from "@/components/AnimatedSection";
 import Image from "next/image";
 import Link from "next/link";
-import { getBlogPostBySlug, getAllBlogSlugs } from "@/data/blogs";
+import { getBlogPostBySlug, getAllBlogSlugs, getRelatedBlogPosts } from "@/data/blogs";
 import Markdown from "markdown-to-jsx";
 import { blogDateToISO } from "@/lib/blog-date";
 import { WHATSAPP_NUMBER } from "@/lib/utils";
@@ -95,8 +96,63 @@ export default async function BlogPostPageEN({ params }: Props) {
     );
   }
 
+  const publishedIso = blogDateToISO(post.date);
+  const wordCount = post.content.trim().split(/\s+/).filter(Boolean).length;
+  const relatedPosts = getRelatedBlogPosts(post.slug, 3);
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.excerpt,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `https://www.kreativlabs.id/en/blog/${post.slug}`,
+    },
+    image: new URL(post.image, "https://www.kreativlabs.id").href,
+    datePublished: publishedIso,
+    dateModified: publishedIso,
+    inLanguage: "id-ID",
+    articleSection: post.category,
+    keywords: post.tags.join(", "),
+    wordCount,
+    author: { "@type": "Organization", name: post.author, url: "https://www.kreativlabs.id/en" },
+    publisher: { "@id": "https://www.kreativlabs.id/#organization" },
+    isPartOf: { "@id": "https://www.kreativlabs.id/#website" },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.kreativlabs.id/en" },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blog",
+        item: "https://www.kreativlabs.id/en/blog",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: post.title,
+        item: `https://www.kreativlabs.id/en/blog/${post.slug}`,
+      },
+    ],
+  };
+
   return (
     <main className="min-h-screen bg-background overflow-x-hidden w-full">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c") }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
       <NavbarEN />
 
       {/* Header Section */}
@@ -135,10 +191,12 @@ export default async function BlogPostPageEN({ params }: Props) {
                 <Clock className="w-3.5 h-3.5" />
                 {post.readTime} read
               </span>
+              <span className="text-foreground/30">•</span>
+              <BlogViewCounter slug={post.slug} locale="en" />
             </div>
 
             {/* Cover Image */}
-            <div className="relative w-full aspect-16/9 sm:aspect-21/9 rounded-2xl overflow-hidden border border-border/80 bg-secondary shadow-md my-8">
+            <div className="relative w-full aspect-video sm:aspect-21/9 rounded-2xl overflow-hidden border border-border/80 bg-secondary shadow-md my-8">
               <Image
                 src={post.image}
                 alt={post.title}
@@ -330,6 +388,53 @@ export default async function BlogPostPageEN({ params }: Props) {
               </div>
             </div>
           </div>
+
+          {/* Related Articles (Internal Linking SEO) */}
+          {relatedPosts.length > 0 && (
+            <section aria-label="Related Articles" className="mt-16">
+              <div className="flex items-center justify-between mb-6">
+                <h2 className="text-xl sm:text-2xl font-bold text-foreground tracking-tight">
+                  Related Articles
+                </h2>
+                <Link
+                  href="/en/blog"
+                  className="text-xs sm:text-sm font-semibold text-primary hover:underline"
+                >
+                  View All →
+                </Link>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                {relatedPosts.map((related) => (
+                  <Link
+                    key={related.slug}
+                    href={`/en/blog/${related.slug}`}
+                    className="group bg-card border border-border/80 hover:border-primary/50 rounded-2xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md"
+                  >
+                    <div className="relative w-full aspect-16/10 bg-secondary overflow-hidden border-b border-border/50">
+                      <Image
+                        src={related.image}
+                        alt={related.title}
+                        fill
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        sizes="(max-width: 640px) 100vw, 33vw"
+                      />
+                    </div>
+                    <div className="p-4 flex flex-col grow justify-between">
+                      <div>
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-primary block mb-1.5">
+                          {related.category}
+                        </span>
+                        <h3 className="text-sm font-bold text-foreground group-hover:text-primary transition-colors line-clamp-2 leading-snug mb-2">
+                          {related.title}
+                        </h3>
+                      </div>
+                      <span className="text-[11px] text-foreground/50">{related.date}</span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Bottom Banner */}
           <AnimatedSection animation="fade-up" delay={150}>

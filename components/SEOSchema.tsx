@@ -1,23 +1,10 @@
-"use client";
-
-import Script from "next/script";
 import { WHATSAPP_NUMBER } from "@/lib/utils";
 
 // Escape "<" agar payload di JSON-LD tidak bisa menutup blok <script>
 // dan menyuntik HTML/JS ke halaman (pola resmi yang dipakai Next.js docs).
 const safeJsonLd = (schema: object) => JSON.stringify(schema).replace(/</g, "\\u003c");
 
-interface SEOSchemaProps {
-  type?: "homepage" | "service" | "blog";
-  pageTitle?: string;
-  pageDescription?: string;
-}
-
-export default function SEOSchema({
-  type = "homepage",
-  pageTitle,
-  pageDescription,
-}: SEOSchemaProps) {
+export default function SEOSchema() {
   // Organization Schema - untuk branding
   const organizationSchema = {
     "@context": "https://schema.org",
@@ -28,7 +15,7 @@ export default function SEOSchema({
     url: "https://www.kreativlabs.id",
     logo: {
       "@type": "ImageObject",
-      url: "https://www.kreativlabs.id/logokreativ.png",
+      url: "https://www.kreativlabs.id/icon-512.png",
       width: 512,
       height: 512,
     },
@@ -91,7 +78,7 @@ export default function SEOSchema({
       "Jasa Pembuatan Website Semarang",
     ],
     url: "https://www.kreativlabs.id",
-    logo: "https://www.kreativlabs.id/logokreativ.png",
+    logo: "https://www.kreativlabs.id/icon-512.png",
     image: [
       "https://www.kreativlabs.id/og-image.png",
       "https://www.kreativlabs.id/companyprofile.png",
@@ -286,38 +273,6 @@ export default function SEOSchema({
     },
   };
 
-  // BreadcrumbList Schema
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: "https://www.kreativlabs.id",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Layanan",
-        item: "https://www.kreativlabs.id#services",
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Portfolio",
-        item: "https://www.kreativlabs.id#projects",
-      },
-      {
-        "@type": "ListItem",
-        position: 4,
-        name: "Kontak",
-        item: "https://www.kreativlabs.id#contact",
-      },
-    ],
-  };
-
   // Service Schema - untuk setiap layanan
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -369,34 +324,24 @@ export default function SEOSchema({
 
   return (
     <>
-      <Script
+      <script
         id="organization-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(organizationSchema) }}
       />
-      <Script
+      <script
         id="local-business-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(localBusinessSchema) }}
       />
-      <Script
+      <script
         id="website-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(websiteSchema) }}
       />
-      <Script
-        id="breadcrumb-schema"
-        type="application/ld+json"
-        strategy="afterInteractive"
-        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbSchema) }}
-      />
-      <Script
+      <script
         id="service-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceSchema) }}
       />
     </>

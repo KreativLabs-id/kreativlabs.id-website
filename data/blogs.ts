@@ -2038,3 +2038,20 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
 export function getAllBlogSlugs(): string[] {
   return blogPosts.map((post) => post.slug);
 }
+
+export function getRelatedBlogPosts(slug: string, limit = 3): BlogPost[] {
+  const current = getBlogPostBySlug(slug);
+  if (!current) return blogPosts.slice(0, limit);
+
+  const currentTags = new Set(current.tags.map((t) => t.toLowerCase()));
+  return blogPosts
+    .filter((post) => post.slug !== slug)
+    .map((post, index) => {
+      const sameCategory = post.category === current.category ? 3 : 0;
+      const sharedTags = post.tags.filter((t) => currentTags.has(t.toLowerCase())).length;
+      return { post, score: sameCategory + sharedTags * 2, index };
+    })
+    .sort((a, b) => b.score - a.score || b.index - a.index)
+    .slice(0, limit)
+    .map((entry) => entry.post);
+}
