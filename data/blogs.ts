@@ -2063,6 +2063,43 @@ export const blogPosts: BlogPost[] = [
           "",
           "Sumber: [ANTARA News](https://news.google.com/rss/articles/CBMisAFBVV95cUxPU1JPNlVMRVV0NmdFbHNCX0M3ZzlDMW1EOTV5cm9WYUVyYWc5cGFQbmVIT3dsTkFYa1hiWmNMQVlidXNzRHl4RVZ3d3ZBN05tTHI4Z0lYMHgzZkZvMDd3QkxvUmZJY1pLbjB6dG5MeDB1cVQza3gyMjN5Qzl2V2pHS2xSREhrTVd1VmpFa1I5OEZ3RXhYbk5XZ3o2OWcyREprQU9iWUZkb1ppX3J4TkxqeNIBswFBVV95cUxQVUc0TmxFMFVNcFl3aEVMOWxIQnkyX2pmVWg4STRMcm5SXzlLaG0yOGdHdWhrMmZHQ3dmNmtkVEVvWGExVnRqQlJDVzV5dTVTVmZQMmI3Q19DelJNOHpLMmRJSGstellfWGlOSEdKZHFfV2ZZWGdITlo3WjJ4cGJoUzU0SjJ5MTNjRHJqdEo4ZlhiOTJNT0RmSC13VndkVWlaaTNBWDFFZTZ0WlFvSTVfMVVaaw?oc=5)"
     ].join("\n")
+  },
+  {
+    id: "forte-design-malang-kesuksesan-ai-lokal-tembus-pasar-jepang",
+    title: "Forte Design Malang: Kesuksesan AI Lokal Tembus Pasar Jepang",
+    slug: "forte-design-malang-kesuksesan-ai-lokal-tembus-pasar-jepang",
+    excerpt: "Forte Design, sebuah perusahaan asal Malang, berhasil menembus pasar Jepang berkat inovasi dalam sistem HR berbasis AI dan aplikasi manajemen bisnis perumahan. Ini menjadi bukti bahwa solusi teknologi lokal mampu bersaing di kancah internasional.",
+    image: "/blog-images/photo-1531482615713-2afd69097998.webp",
+    author: "Tim KreativLabs",
+    date: "17 Desember 2026",
+    category: "Update Teknologi",
+    tags: ["AI","UMKM","Teknologi Bisnis","Manajemen Bisnis","Inovasi"],
+    readTime: "3 menit",
+    content: [
+          "Forte Design asal Malang baru-baru ini menunjukkan kemampuan luar biasa dengan menembus pasar Jepang. Keberhasilan ini bukan terjadi begitu saja, melainkan berkat pengembangan solusi teknologi yang terbukti efektif, salah satunya adalah sistem Human Resources (HR) yang didukung kecerdasan buatan (AI) dan aplikasi manajemen bisnis untuk sektor perumahan.",
+          "",
+          "Dalam dunia bisnis yang semakin kompetitif, adopsi teknologi menjadi kunci utama bagi perusahaan, termasuk UMKM, untuk bertahan dan berkembang. Forte Design membuktikan bahwa produk teknologi lokal tidak kalah saing dengan produk internasional, bahkan mampu menawarkan solusi yang unik dan sesuai dengan kebutuhan pasar global.",
+          "",
+          "## Sistem HR Berbasis AI: Efisiensi dan Akurasi Rekrutmen",
+          "",
+          "Salah satu inovasi unggulan Forte Design adalah sistem HR yang menggunakan kecerdasan buatan. Sistem ini dirancang untuk mengotomatisasi banyak tugas rekrutmen dan manajemen karyawan yang memakan waktu. Mulai dari penyaringan CV secara otomatis, penjadwalan wawancara, hingga analisis kinerja karyawan, semua dapat ditangani dengan lebih efisien menggunakan AI.",
+          "",
+          "Dengan memanfaatkan AI, perusahaan dapat mengurangi potensi bias dalam proses rekrutmen dan memastikan bahwa kandidat yang terpilih benar-benar sesuai dengan kualifikasi yang dibutuhkan. Selain itu, analisis data yang dihasilkan AI juga dapat membantu manajemen dalam pengambilan keputusan strategis terkait pengembangan sumber daya manusia.",
+          "",
+          "## Aplikasi Manajemen Bisnis Perumahan: Solusi Terintegrasi untuk Pengembang",
+          "",
+          "Selain solusi HR, Forte Design juga mengembangkan aplikasi manajemen bisnis khusus untuk pengembang properti. Aplikasi ini mencakup berbagai aspek penting dalam operasional bisnis perumahan, mulai dari pengelolaan proyek, inventaris, hingga layanan pelanggan.",
+          "",
+          "Aplikasi ini membantu pengembang untuk memantau progres pembangunan, mengelola stok material, serta melacak interaksi dengan calon pembeli atau penghuni. Tujuannya adalah untuk menciptakan alur kerja yang lebih mulus dan transparan, sehingga meningkatkan kepuasan pelanggan dan efisiensi operasional secara keseluruhan.",
+          "",
+          "## Pelajaran untuk UMKM Indonesia",
+          "",
+          "Kisah Forte Design Malang menembus pasar Jepang memberikan pelajaran berharga bagi UMKM di Indonesia. Ini menunjukkan bahwa investasi pada pengembangan teknologi yang tepat sasaran dapat membuka peluang pasar yang lebih luas. Kualitas produk dan kemampuan adaptasi terhadap kebutuhan pasar menjadi faktor penentu keberhasilan.",
+          "",
+          "UMKM di Indonesia perlu terus mendorong inovasi dan pemanfaatan teknologi digital, termasuk AI, untuk meningkatkan daya saing. Dengan solusi yang tepat, bisnis lokal dapat bertransformasi menjadi pemain yang diperhitungkan, baik di pasar domestik maupun internasional.",
+          "",
+          "Sumber: [TIMES Indonesia](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdXZqVE1PM1lDUTFPbmRnWC1DZDFHODNGdmxuLTJxY2tmVi04SHgtVFNkXzdRR0l0MlljMjlJa0NYOE9ya3pRaUI1Z2lHYnhTaWhOaHVpWngwVmhsUXFjS0d4TzQ5ZXhjVjFMaHdpUmZFOGtkcGRSbmM0bWZGS1Bab3p4NEFWclBlUmdqaXNCRWl4YlozZUI2RUpaR3Q4NmFRWENERHkwVVVPNDBGWTJlRUxmbDYtYnViNXlDRks2MUctR2JMM0JnR3JuOUMtQmlQN1dSY2RLaVlULU9Ib3p3VHM0alZEXzZoV2IwdjB3?oc=5)"
+    ].join("\n")
   }
 ];
 
