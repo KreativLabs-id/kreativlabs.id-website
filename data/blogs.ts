@@ -2137,6 +2137,43 @@ export const blogPosts: BlogPost[] = [
           "",
           "Sumber: [JPNN.com](https://news.google.com/rss/articles/CBMinwFBVV95cUxNZlMwS0lEY3dweVFhNG9KTUtldHRuX2NiSjk2WTk1cnR6YTdmbU95emlzR1BZakltVXRGbDZvU3RGWWZQQ0QydTdFaHg3TTJTaWtreW9RRWdNX3o1STBnS3AyTnVZbk1mN095ZWNvdmhqMWs4VnoyNTZvRWpaMVdrcXl6MTcxY1gxU0NEN1ZqbDA4UTEyZWRMTl8wejlwc2PSAaIBQVVfeXFMT0h2amwteEx5M0haQ2xQUFU1UFBBN1N6elV4VGNjcXVRRlM4YzdUMWMyU0VDUHdBdjVTWUlJMy0wMEJ0X1d3YW85dHV5UFZvTGNHUkZ5MWxic0RCSnNDZ08wTm4zZnlZU2VUa09ETDVjQVhwRmF2WWhQUmlCWjlvRVhGcDhGQ0ZuQnhWeGpHbzQ3a1BZbXdNREdQMEpzR3dOSjdB?oc=5)"
     ].join("\n")
+  },
+  {
+    id: "ancaman-keamanan-siber-meningkat-ai-dunia-usaha",
+    title: "Ancaman Keamanan Siber Meningkat Seiring Perkembangan AI untuk Dunia Usaha",
+    slug: "ancaman-keamanan-siber-meningkat-ai-dunia-usaha",
+    excerpt: "Perkembangan teknologi kecerdasan buatan membawa risiko keamanan siber baru bagi dunia usaha, menuntut kesiapan operasional yang lebih baik.",
+    image: "/blog-images/photo-1555066931-4365d14bab8c.webp",
+    author: "Tim KreativLabs",
+    date: "22 Desember 2026",
+    category: "Update Teknologi",
+    tags: ["Keamanan Siber","Teknologi AI","Tips Bisnis","Operasional Usaha"],
+    readTime: "4 menit",
+    content: [
+          "Perkembangan teknologi kecerdasan buatan atau AI yang semakin canggih membawa dampak ganda bagi dunia usaha. Di satu sisi, teknologi ini mempermudah berbagai proses operasional harian. Di sisi lain, peningkatan kecanggihan ini juga memicu ancaman serangan siber baru yang mengincar sektor bisnis.",
+          "",
+          "Banyak pelaku usaha yang mulai mengandalkan sistem otomatisasi dan perangkat berbasis AI untuk mempercepat pekerjaan. Sayangnya, tidak semua sistem tersebut diimbangi dengan perlindungan data yang memadai. Situasi ini membuat celah keamanan lebih mudah dimanfaatkan pihak luar yang tidak bertanggung jawab.",
+          "",
+          "## Memahami Risiko Keamanan Siber yang Mengintai Bisnis",
+          "",
+          "Ancaman siber saat ini tidak lagi hanya menyasar perusahaan skala besar dengan aset digital bernilai tinggi. Bisnis skala menengah dan kecil yang mulai mengadopsi sistem digital juga menjadi sasaran empuk. Pelaku kejahatan siber seringkali memanfaatkan kelemahan pada sistem yang belum diperbarui.",
+          "",
+          "Sebagai contoh, penggunaan alat bantu berbasis AI yang terhubung langsung dengan data sensitif pelanggan memerlukan pengawasan ketat. Jika akses masuk ke sistem tersebut mudah dijebol, data penting perusahaan dan konsumen bisa bocor dalam waktu singkat. Hal ini tentu dapat merusak reputasi usaha yang telah dibangun bertahun-tahun.",
+          "",
+          "## Langkah Praktis Melindungi Data dan Operasional Usaha",
+          "",
+          "Menghadapi risiko siber yang terus berkembang, pemilik usaha perlu mengambil langkah pencegahan sejak dini. Langkah paling dasar adalah memastikan seluruh perangkat lunak dan sistem yang digunakan selalu mendapatkan pembaruan keamanan terbaru dari penyedia resminya.",
+          "",
+          "Selain itu, penting untuk membatasi akses data penting hanya kepada karyawan yang benar-benar membutuhkan. Penggunaan kata sandi yang kuat serta penerapan verifikasi ganda pada akun bisnis juga bisa mengurangi risiko pembobolan akun secara signifikan. Edukasi berkala bagi tim internal mengenai bahaya tautan mencurigai juga sangat membantu.",
+          "",
+          "## Evaluasi Sistem Teknologi yang Digunakan",
+          "",
+          "Adopsi teknologi memang sebuah keharusan agar usaha tetap kompetitif di pasar. Namun, kecepatan adopsi ini harus berjalan seiring dengan kesadaran akan risiko keamanannya. Melakukan audit rutin terhadap sistem digital yang dipakai akan membantu menemukan celah sebelum dimanfaatkan pihak lain.",
+          "",
+          "Pemilik usaha disarankan untuk secara berkala memeriksa izin akses aplikasi pihak ketiga yang terhubung dengan sistem operasional utama. Dengan langkah antisipasi yang tepat, pemanfaatan teknologi modern dapat berjalan aman tanpa mengorbankan keamanan data bisnis.",
+          "",
+          "Sumber: [Bloomberg Technoz](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmRXNG4tNGZjMGRLRHF2bkpDel93Qkw4UHg0VXpKTkpybTFLbnc1d1Y5SldzTlAxR3hYbm9IX29tN2NoZmYteXozS0dULVpQdXVRLWtLQUp2ZEN6c1c0ZjB3S0hvS3BqN2c5S2Q1b1FtRXU3YXltWVZmR21sY0JyZmpiaktfRVRKRmN1b1Zkd2pYcjdMTFNkXzVzRUU0NG1CZjNNT3ZNbU1Lbjg3UVdFSHR3?oc=5)"
+    ].join("\n")
   }
 ];
 
