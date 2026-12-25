@@ -2174,6 +2174,43 @@ export const blogPosts: BlogPost[] = [
           "",
           "Sumber: [Bloomberg Technoz](https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmRXNG4tNGZjMGRLRHF2bkpDel93Qkw4UHg0VXpKTkpybTFLbnc1d1Y5SldzTlAxR3hYbm9IX29tN2NoZmYteXozS0dULVpQdXVRLWtLQUp2ZEN6c1c0ZjB3S0hvS3BqN2c5S2Q1b1FtRXU3YXltWVZmR21sY0JyZmpiaktfRVRKRmN1b1Zkd2pYcjdMTFNkXzVzRUU0NG1CZjNNT3ZNbU1Lbjg3UVdFSHR3?oc=5)"
     ].join("\n")
+  },
+  {
+    id: "manfaat-katalog-digital-untuk-mendukung-promosi-umkm-lokal",
+    title: "Manfaat Katalog Digital untuk Mendukung Promosi UMKM Lokal",
+    slug: "manfaat-katalog-digital-untuk-mendukung-promosi-umkm-lokal",
+    excerpt: "Pelajari bagaimana pemanfaatan katalog digital berbasis web dapat membantu UMKM lokal memperluas jangkauan promosi produk dan potensi daerah.",
+    image: "/blog-images/photo-1556745757-8d76bdb6984b.webp",
+    author: "Tim KreativLabs",
+    date: "25 Desember 2026",
+    category: "Tips Bisnis",
+    tags: ["UMKM","Katalog Digital","Tips Bisnis","Digitalisasi"],
+    readTime: "4 menit",
+    content: [
+          "Kegiatan Kuliah Kerja Nyata dari Universitas Negeri Yogyakarta baru-baru ini menyoroti pengembangan katalog digital untuk mendokumentasikan potensi dan produk UMKM di Padukuhan Gatak. Langkah semacam ini menunjukkan bahwa dokumentasi produk secara digital bukan lagi hal yang asing bagi pelaku usaha skala kecil.",
+          "",
+          "Bagi pemilik usaha di tingkat lokal, mengandalkan brosur cetak atau sekadar memotret produk lalu mengunggahnya satu per satu di media sosial terkadang kurang efektif untuk jangka panjang. Brosur fisik mudah hilang atau rusak, sementara postingan media sosial cepat tenggelam oleh arus informasi baru.",
+          "",
+          "## Mengapa Katalog Digital Lebih Efektif Dibandingkan Cetak",
+          "",
+          "Katalog digital merangkum seluruh informasi produk, mulai dari foto, spesifikasi singkat, hingga kontak pemesanan, ke dalam satu tautan yang mudah dibagikan kapan saja. Calon pembeli tidak perlu menggulir linimasa media sosial yang panjang hanya untuk mencari daftar harga atau varian produk yang mereka inginkan.",
+          "",
+          "Selain itu, tautan katalog digital dapat disematkan di bio profil bisnis atau dibagikan secara instan melalui aplikasi pesan singkat kepada calon pelanggan baru. Hal ini memberikan kesan yang lebih rapi dan profesional bagi toko online maupun usaha rumahan Anda.",
+          "",
+          "## Langkah Sederhana Membuat Katalog Produk Sendiri",
+          "",
+          "Anda tidak memerlukan keahlian pemrograman yang rumit untuk mulai merintis katalog digital bagi usaha Anda. Cukup kumpulkan foto produk terbaik dengan pencahayaan yang jelas, lalu tuliskan deskripsi jujur beserta kisaran harga pada setiap item.",
+          "",
+          "Setelah itu, manfaatkan platform pembuat dokumen daring atau situs web sederhana untuk menyusun kumpulan informasi tersebut menjadi satu halaman terpusat. Anda juga bisa meminta bantuan pihak lain atau memanfaatkan layanan pembuatan halaman web sederhana jika ingin tampilannya terlihat lebih khusus.",
+          "",
+          "## Memaksimalkan Potensi Usaha Melalui Aset Digital",
+          "",
+          "Memiliki katalog digital berarti Anda telah selangkah lebih maju dalam membangun arsip produk yang tertata dengan baik. Ketika ada pameran atau calon pembeli menanyakan daftar produk secara lengkap, Anda cukup mengirimkan satu tautan praktis yang bisa diakses dari berbagai perangkat.",
+          "",
+          "Digitalisasi usaha lokal tidak selalu harus dimulai dari sistem yang besar dan mahal. Mulailah dari langkah kecil seperti merapikan daftar produk ke dalam format digital agar bisnis Anda semakin siap menjangkau pasar yang lebih luas.",
+          "",
+          "Sumber: [Kompasiana.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQYm93RnBSWTlKSGFEVGRUcC1ndXMxRXlCWnJNM1NHM3A4THpmalRPVmFMUmlsSTh1Njc5dl9FemVtRU9PUWNTcmt1NDRBaHpDYW1wd2dQTU5Nc2l0cDByUVl2OWotN1dCV0NnLS1maXhscEU2Q1pGZ3Z4MEpwWkhkQW14Y3N3V0xaZ3ZKVEJKUGtjUjRsRmM3OEtYVXJsdXUyTHlubXdKNjBUR1hnWnpkdTNERndzbHNkN2M2aEpXekRUc2tuT1E?oc=5)"
+    ].join("\n")
   }
 ];
 
