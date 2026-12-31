@@ -2248,6 +2248,43 @@ export const blogPosts: BlogPost[] = [
           "",
           "Sumber: [detikNews](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVlza19lSHhldmhLeWF0dDRoLUZTMzE3MER6VzUtTzlNbnhMang2R1RiU3czYTZ6a19Za0t4WVRYREc5SnlPeGNUUUo1VHA4RnBXekdTS093RUszczZmMkpoUVhqMjRlRnNadDNITUpZZENKeVhkMGpwYlRNVHZSNXVTOFpJSFRscFdPT2JkSlNnWmZKaUhZeklfOEY0UU9nVVl2bHJB0gGrAUFVX3lxTE5TeVoza2JxZHpaUzRyd1ZfQnpPVGVLOUNLUndiMzVncWQxLWZMbm9rV0JDZVU1eGw2eFhrUFFDN2hfQkRuZXRtNkxkSzl6MzdUSkJXcnV1bDFCbXBvUEJ3OVpQbjdua3JVWlV4aTNyeUZySDVIaHJJSXdhZi15S2dvNEFxa214b0tqRTVPZVFEd2RaRTdLX0JzeVNVOVUyd3M5cUlEOUxnZ3huZw?oc=5)"
     ].join("\n")
+  },
+  {
+    id: "mewaspadai-otomatisasi-serangan-siber-berbasis-ai",
+    title: "Mewaspadai Otomatisasi Serangan Siber Berbasis AI untuk Pelindungan Usaha",
+    slug: "mewaspadai-otomatisasi-serangan-siber-berbasis-ai",
+    excerpt: "Perkembangan teknologi AI turut dimanfaatkan pelaku kejahatan siber untuk mengotomatisasi serangan. Pelaku usaha perlu memahami risikonya dan memperkuat sistem keamanan.",
+    image: "/blog-images/photo-1550751827-4bd374c3f58b.webp",
+    author: "Tim KreativLabs",
+    date: "31 Desember 2026",
+    category: "Update Teknologi",
+    tags: ["Keamanan Siber","Kecerdasan Buatan","Teknologi Bisnis","Manajemen Risiko"],
+    readTime: "4 menit",
+    content: [
+          "Perkembangan teknologi kecerdasan buatan membawa banyak kemudahan bagi operasional bisnis, mulai dari layanan pelanggan hingga pembuatan konten pemasaran. Namun, teknologi yang sama ternyata juga diadopsi oleh pihak tak bertanggung jawab untuk melancarkan kejahatan siber secara lebih otomatis.",
+          "",
+          "Berdasarkan laporan terbaru, pemanfaatan AI dalam ekosistem digital membuat pola serangan siber menjadi lebih cepat dan terstruktur. Hal ini tentu menjadi tantangan tersendiri bagi para pelaku usaha yang sebagian besar aset operasionalnya kini sudah beralih ke ranah digital.",
+          "",
+          "## Memahami Ancaman Serangan Siber yang Semakin Otomatis",
+          "",
+          "Dulu, upaya peretasan atau phishing biasanya dilakukan secara manual dengan sasaran yang terbatas. Kini, bantuan sistem otomatis membuat pihak peretas dapat memindai celah keamanan di berbagai platform bisnis dalam waktu singkat tanpa perlu intervensi manusia yang masif.",
+          "",
+          "Bagi pemilik usaha, ancaman ini tidak hanya menyasar perusahaan berskala besar saja. Toko online, situs web perusahaan, hingga aplikasi kasir yang terhubung ke internet juga berpotensi menjadi target empuk apabila sistem dasarnya mengabaikan pembaruan keamanan rutin.",
+          "",
+          "## Langkah Mitigasi Sederhana untuk Melindungi Bisnis",
+          "",
+          "Menghadapi risiko keamanan yang kian kompleks, pemilik usaha tidak perlu panik tetapi harus mengambil langkah antisipasi yang konkrit. Sebagai contoh, pastikan seluruh perangkat lunak, plugin website, dan aplikasi operasional selalu diperbarui ke versi terbaru guna menutup celah keamanan yang ditemukan pengembang.",
+          "",
+          "Selain itu, gunakan metode otentikasi berlalu atau verifikasi dua langkah (2FA) untuk setiap akun penting yang mengelola data keuangan dan data pelanggan. Edukasi tim internal juga memegang peranan penting agar tidak mudah mengklik tautan mencurigakan yang mengatasnamakan mitra bisnis.",
+          "",
+          "## Menjaga Kepercayaan Pelanggan Melalui Keamanan Data",
+          "",
+          "Keamanan digital bukan sekadar urusan teknis bagian IT, melainkan fondasi untuk menjaga kepercayaan pelanggan terhadap merek usaha Anda. Ketika data konsumen terlindungi dengan baik dari potensi kebocoran, reputasi bisnis pun akan tetap terjaga di tengah ketatnya persaingan pasar.",
+          "",
+          "Adopsi teknologi selalu menghadirkan dua sisi mata uang yang berbeda antara peluang efisiensi dan risiko kerentanan. Dengan meningkatkan kewaspadaan sejak dini, operasional usaha dapat terus berjalan lancar tanpa harus cemas terhadap ancaman siber yang tidak terduga.",
+          "",
+          "Sumber: [Indo Bali News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnlDQURsYW5oc1BKOXkxSjBOc09Sd09HMU1RYTcxMEE1anp3NkZxNlA1UGcyODJKYjdMSWJVMGNKem16b3dQRXBpLVYzZlpyXzVtVEt0VEs2N1ZPaHItOFlWRzZEblhLR3JiV25YY19ZazZyb25yRGZxcnd5a2J3YlRvajdMQ2cxSkxLWjBVUGVFSVpMY2VxNmpCOGF3SXZCSmFHMjk0RklaSl9oRHhWbmx1NUZmT2Q4VzZvdjRXR3UxbldueTFUZVp5bVJOOEdsempDXzBR?oc=5)"
+    ].join("\n")
   }
 ];
 
