@@ -2285,6 +2285,43 @@ export const blogPosts: BlogPost[] = [
           "",
           "Sumber: [Indo Bali News](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnlDQURsYW5oc1BKOXkxSjBOc09Sd09HMU1RYTcxMEE1anp3NkZxNlA1UGcyODJKYjdMSWJVMGNKem16b3dQRXBpLVYzZlpyXzVtVEt0VEs2N1ZPaHItOFlWRzZEblhLR3JiV25YY19ZazZyb25yRGZxcnd5a2J3YlRvajdMQ2cxSkxLWjBVUGVFSVpMY2VxNmpCOGF3SXZCSmFHMjk0RklaSl9oRHhWbmx1NUZmT2Q4VzZvdjRXR3UxbldueTFUZVp5bVJOOEdsempDXzBR?oc=5)"
     ].join("\n")
+  },
+  {
+    id: "menghindari-penipuan-berbasis-ai-untuk-bisnis",
+    title: "Mengenal Modus Penipuan Berbasis AI dan Langkah Antisipasinya untuk Pemilik Usaha",
+    slug: "menghindari-penipuan-berbasis-ai-untuk-bisnis",
+    excerpt: "Pelaku kejahatan kini memanfaatkan teknologi AI untuk melakukan penipuan suara dan video palsu. Kenali cara menghindarinya demi keamanan operasional usaha.",
+    image: "/blog-images/photo-1518770660439-4636190af475.webp",
+    author: "Tim KreativLabs",
+    date: "1 Januari 2027",
+    category: "Update Teknologi",
+    tags: ["Keamanan Bisnis","Kecerdasan Buatan","Tips Usaha","Teknologi"],
+    readTime: "4 menit",
+    content: [
+          "Perkembangan teknologi kecerdasan buatan atau AI membawa banyak kemudahan bagi operasional bisnis sehari-hari. Namun di sisi lain, teknologi ini juga mulai disalahgunakan oleh pihak yang tidak bertanggung jawab untuk melakukan aksi kejahatan dengan modus yang semakin canggih.",
+          "",
+          "Salah satu bentuk ancaman yang kini mulai marak adalah penipuan berbasis AI, seperti pemalsuan suara atau video yang sering disebut sebagai deepfake. Pelaku dapat meniru suara rekan kerja, mitra bisnis, atau bahkan pimpinan perusahaan untuk mengelabui staf dan meminta transfer dana darurat.",
+          "",
+          "## Mewaspadai Suara dan Video Palsu dalam Komunikasi Bisnis",
+          "",
+          "Modus operasional penipuan ini biasanya dilakukan melalui panggilan telepon singkat atau pengiriman pesan video yang terlihat sangat meyakinkan. Pelaku memanfaatkan rekaman suara asli dari media sosial untuk melatih sistem AI agar mampu menirukan intonasi bicara seseorang secara akurat.",
+          "",
+          "Bagi pemilik usaha, situasi ini menuntut kewaspadaan ekstra dalam mengelola komunikasi yang berkaitan dengan keuangan dan data penting. Staf bagian keuangan atau administrasi perlu diberikan pemahaman agar tidak langsung percaya begitu saja hanya karena mendengar suara atasan di telepon.",
+          "",
+          "## Menerapkan Prosedur Verifikasi Keuangan yang Berlaku Ketat",
+          "",
+          "Untuk menghindari kerugian akibat penipuan berbasis AI, perusahaan perlu memperketat standar operasional prosedur terkait pencairan dana atau perubahan nomor rekening. Setiap instruksi yang dikirimkan melalui saluran komunikasi suara atau video wajib diverifikasi ulang melalui jalur resmi yang berbeda.",
+          "",
+          "Sebagai contoh, jika seorang pimpinan meminta transfer mendesak lewat telepon, staf harus mengonfirmasi ulang melalui pesan teks di aplikasi resmi perusahaan atau menemui langsung jika memungkinkan. Prosedur berlapis ini berfungsi sebagai benteng pertahanan utama untuk memastikan keaslian perintah.",
+          "",
+          "## Edukasi Internal dan Peningkatan Kesadaran Tim",
+          "",
+          "Teknologi pencegahan terbaik tidak akan berjalan optimal tanpa kesadaran dari setiap individu di dalam tim usaha. Pemilik bisnis perlu secara rutin memberikan informasi terbaru kepada karyawan mengenai berbagai modus kejahatan siber yang sedang berkembang.",
+          "",
+          "Membangun budaya kerja yang terbuka untuk melakukan konfirmasi ganda jauh lebih efektif daripada mengandalkan asumsi bahwa komunikasi berjalan aman. Dengan langkah antisipasi yang konsisten, usaha Anda dapat terhindar dari risiko kerugian finansial yang bersumber dari penyalahgunaan teknologi.",
+          "",
+          "Sumber: [rmol jateng](https://news.google.com/rss/articles/CBMiogFBVV95cUxPLWoybklBWDZJUjNpY25pdTQ2UU5mU1pXU0Q1dlRTVGRpV19aTlhURnFDWmc1TEdhRjNrYkxZRWhmRVI1VXJqRzhINmFGWjZmVWtJZ3dtWjlycFZzR0d2SV9iUzdPTFdSYkRVdV9wb3dZRkZ4UlcwT1lHVkFkWUNyNVE0OWFrNHllZURxcVFkRk1EeXRSN0lMaGJ1alBTWEZKaHc?oc=5)"
+    ].join("\n")
   }
 ];
 
